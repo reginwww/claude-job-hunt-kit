@@ -6,6 +6,9 @@ want once, then you can just say:
 - **"job search"** → it finds fresh posts that fit you and shows a short list
 - **paste a job link** → it checks your fit honestly, then writes a tailored resume and cover letter
 - **"I applied to Example Co"** → it updates your job tracker
+- **"prep me for my interview with Example Co"** → a one-page prep sheet (likely questions, answers
+  from your real experience, gaps, questions to ask, company brief, checklist) plus a mock interview
+- **"refresh my resume"** → adds your new job, skills or certificates and makes a new master resume
 
 It **never invents** experience, and it **never applies or sends anything** for you. You stay in control.
 
@@ -23,7 +26,9 @@ job-hunt/
 ├── profile.md   ← YOU fill this in: your resume, roles, pay, deal-breakers
 ├── search.md    ← how to search for jobs
 ├── apply.md     ← how to check fit + write resume and cover letter
-└── applied.md   ← how to update your tracker
+├── applied.md   ← how to update your tracker
+├── interview.md ← interview prep page + mock interview
+└── refresh.md   ← how to update your master resume
 ```
 
 The only file you need to change is **`profile.md`**.
@@ -80,6 +85,9 @@ Start a new chat and type: **`job search`**
 | a job link (or paste the job description) | Honest fit check. If it's worth it: tailored resume + cover letter files |
 | a job link + its screening questions | Also drafts answers in your voice |
 | `I applied to Example Co` | Marks it Applied in your tracker with a check-back date |
+| `I got an interview with Example Co on Thursday` | Researches the company, asks for your real stories, builds a one-page prep sheet with tick-box checklist |
+| `mock interview` | Claude plays the interviewer, one question at a time, with feedback after each answer |
+| `refresh my resume` | Adds what's new (job, skills, certificates) and makes a fresh master resume |
 | `update my profile` | Helps you change pay, roles, deal-breakers, new skills |
 
 **Always read the resume before you send it.** Claude is good, not perfect.

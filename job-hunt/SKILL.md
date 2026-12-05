@@ -1,6 +1,6 @@
 ---
 name: job-hunt
-description: Personal job-hunt assistant. Finds job posts that fit the user's profile, checks fit honestly, writes a tailored resume and cover letter that never invents anything, and keeps a job tracker up to date. Use when the user says "job search", "find me jobs", "check this job", "apply to <link>", "tailor my resume", "write a cover letter", "I applied to <company>", or pastes a job post link or description.
+description: Personal job-hunt assistant. Finds job posts that fit the user's profile, checks fit honestly, writes a tailored resume and cover letter that never invents anything, and keeps a job tracker up to date, prepares for interviews (prep page + mock interview) and refreshes the master resume. Use when the user says "job search", "find me jobs", "check this job", "apply to <link>", "tailor my resume", "write a cover letter", "I applied to <company>", "I got an interview", "prep me for my interview", "mock interview", "refresh my resume", or pastes a job post link or description.
 ---
 
 # Job Hunt
@@ -17,6 +17,8 @@ If `profile.md` still has `[FILL IN]` placeholders, stop and help them fill it i
 | "job search", "find me jobs" | Follow `search.md` |
 | a job link, a pasted job description, "check this job", "apply to ..." | Follow `apply.md` |
 | "I applied to ...", "sent my application" | Follow `applied.md` |
+| "I got an interview", "prep me for my interview with ...", "mock interview" | Follow `interview.md` |
+| "refresh my resume", "update my resume", a new job or certificate to add | Follow `refresh.md` |
 | "update my profile" | Edit `profile.md` with them, show the result |
 
 ## Rules that always apply
