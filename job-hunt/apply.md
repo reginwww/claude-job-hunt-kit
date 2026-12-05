@@ -27,8 +27,10 @@ Start from the resume in `profile.md`.
 - **Skills:** most relevant first; use the job's wording for things they really have.
 - Keep it ATS-friendly: one column, no tables or text boxes, no images, standard headings
   (Summary, Experience, Skills, Education), plain fonts.
-- Check before handing over: every claim traces to `profile.md`, no AI-sounding words, no em dashes,
-  1-2 pages.
+- Lead each role with achievements, not duties: action + what they did + result with a number,
+  using only numbers from `profile.md`.
+- Before handing over, run the quick check in `review.md` (step 5). If a key bullet would be much
+  stronger with a number you don't have, ask for it in the summary instead of guessing.
 
 Make it a Word document (.docx) and a PDF, named `<Name>-Resume-<Company>`.
 

@@ -47,6 +47,9 @@ Then add anything true that isn't on it yet (tools, numbers, wins, certificates 
 [FILL IN: paste your resume text here]
 ```
 
+Make it strong: for each role, note real numbers (money, %, time saved, how many, team size) and
+results. Not sure? Ask Claude to "review my resume" and it will ask you the right questions.
+
 Extra facts:
 - [FILL IN]
 

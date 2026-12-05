@@ -8,6 +8,8 @@ want once, then you can just say:
 - **"I applied to Example Co"** → it updates your job tracker
 - **"prep me for my interview with Example Co"** → a one-page prep sheet (likely questions, answers
   from your real experience, gaps, questions to ask, company brief, checklist) plus a mock interview
+- **"review my resume"** → scores it like a recruiter, turns duties into quantified achievements
+  (it asks you for the numbers, it never makes them up) and removes anything that sounds AI-written
 - **"refresh my resume"** → adds your new job, skills or certificates and makes a new master resume
 
 It **never invents** experience, and it **never applies or sends anything** for you. You stay in control.
@@ -27,6 +29,7 @@ job-hunt/
 ├── search.md    ← how to search for jobs
 ├── apply.md     ← how to check fit + write resume and cover letter
 ├── applied.md   ← how to update your tracker
+├── review.md    ← resume review: numbers, achievements, sounds human
 ├── interview.md ← interview prep page + mock interview
 └── refresh.md   ← how to update your master resume
 ```
@@ -102,6 +105,7 @@ Start a new chat and type: **`job search`**
 | `I applied to Example Co` | Marks it Applied in your tracker with a check-back date |
 | `I got an interview with Example Co on Thursday` | Researches the company, asks for your real stories, builds a one-page prep sheet with tick-box checklist |
 | `mock interview` | Claude plays the interviewer, one question at a time, with feedback after each answer |
+| `review my resume` | Recruiter-style scorecard, top 3 fixes, before/after bullets with your numbers, AI-sounding words removed |
 | `refresh my resume` | Adds what's new (job, skills, certificates) and makes a fresh master resume |
 | `update my profile` | Helps you change pay, roles, deal-breakers, new skills |
 
