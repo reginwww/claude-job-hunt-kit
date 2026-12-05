@@ -10,6 +10,12 @@ want once, then you can just say:
   from your real experience, gaps, questions to ask, company brief, checklist) plus a mock interview
 - **"review my resume"** → scores it like a recruiter, turns duties into quantified achievements
   (it asks you for the numbers, it never makes them up) and removes anything that sounds AI-written
+- **"job week"** → a weekly session: replies, tracker updates, this week's picks and a one-screen plan
+- **"is this legit?"** → checks a job or message for scam signs (every job gets this check anyway)
+- **paste a recruiter message** → drafts a reply in your voice for you to send
+- **"I got an offer"** → take-home pay (employee vs contractor), contract risks, a counter-offer draft
+- **"fix my LinkedIn"** → new headline, About and experience from your real results
+- **"how am I doing?"** → progress dashboard, skill gaps to learn, and "why am I not getting replies?"
 - **"refresh my resume"** → adds your new job, skills or certificates and makes a new master resume
 
 It **never invents** experience, and it **never applies or sends anything** for you. You stay in control.
@@ -30,6 +36,12 @@ job-hunt/
 ├── apply.md     ← how to check fit + write resume and cover letter
 ├── applied.md   ← how to update your tracker
 ├── review.md    ← resume review: numbers, achievements, sounds human
+├── week.md      ← the weekly session
+├── safety.md    ← scam and red-flag check
+├── replies.md   ← replies to recruiters and employers
+├── offer.md     ← offer check and salary negotiation
+├── linkedin.md  ← LinkedIn makeover
+├── progress.md  ← dashboard, skill gaps, "why no replies?"
 ├── update.md    ← how to get the latest version (keeps your profile)
 ├── interview.md ← interview prep page + mock interview
 └── refresh.md   ← how to update your master resume
@@ -107,6 +119,12 @@ Start a new chat and type: **`job search`**
 | `I got an interview with Example Co on Thursday` | Researches the company, asks for your real stories, builds a one-page prep sheet with tick-box checklist |
 | `mock interview` | Claude plays the interviewer, one question at a time, with feedback after each answer |
 | `review my resume` | Recruiter-style scorecard, top 3 fixes, before/after bullets with your numbers, AI-sounding words removed |
+| `job week` | Weekly session: replies, tracker updates, pick 3-5 jobs, one-screen plan |
+| `is this legit?` + a job or message | Scam and red-flag check with safe next steps |
+| a recruiter message | Reply draft in your voice (you send it) |
+| `I got an offer` + the offer | Take-home pay, contract risks, whether to negotiate, counter-offer draft |
+| `fix my LinkedIn` | Headline options, About, experience bullets, skills |
+| `how am I doing?` | Dashboard, top skill gaps with courses, and what to change if replies are low |
 | `refresh my resume` | Adds what's new (job, skills, certificates) and makes a fresh master resume |
 | `update my profile` | Helps you change pay, roles, deal-breakers, new skills |
 

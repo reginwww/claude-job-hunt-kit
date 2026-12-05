@@ -26,6 +26,7 @@ apply `profile.md`:
 - **SKIP** anything that breaks a deal-breaker, the work-setup rule, the hiring-country rule, or that is
   mostly work they have never done. Count these; don't list them.
 - Open a posting page only when the snippet can't settle a deal-breaker and the site allows it.
+- Drop anything with clear scam signs (`safety.md`), and count them in the skipped line.
 - Rank the rest STRONG FIT, then POSSIBLE. Prefer senior scope and posts that show salary.
 
 ## 4. Show the short list (max 10)

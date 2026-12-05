@@ -1,6 +1,6 @@
 ---
 name: job-hunt
-description: Personal job-hunt assistant. Finds job posts that fit the user's profile, checks fit honestly, writes a tailored resume and cover letter that never invents anything, and keeps a job tracker up to date, prepares for interviews (prep page + mock interview) and refreshes the master resume, and reviews a resume so it is quantified, impressive and does not sound AI-written. Use when the user says "job search", "find me jobs", "check this job", "apply to <link>", "tailor my resume", "write a cover letter", "I applied to <company>", "I got an interview", "prep me for my interview", "mock interview", "refresh my resume", "review my resume", "update my job-hunt skill", or pastes a job post link or description.
+description: Personal job-hunt assistant covering the whole search - finding jobs that fit, honest fit and scam checks, tailored resumes and cover letters (never invented, quantified, not AI-sounding), resume and LinkedIn reviews, recruiter replies, interview prep and mock interviews, offer and salary checks, a weekly session, a progress dashboard and a job tracker. Use for "job search", "job week", a job link or description, "apply to", "I applied", "review my resume", "fix my LinkedIn", "a recruiter messaged me", "I got an interview", "mock interview", "I got an offer", "is this a scam", "how am I doing", "update my job-hunt skill", or anything else about their job hunt.
 ---
 
 # Job Hunt
@@ -20,6 +20,12 @@ If `profile.md` still has `[FILL IN]` placeholders, stop and help them fill it i
 | "I got an interview", "prep me for my interview with ...", "mock interview" | Follow `interview.md` |
 | "refresh my resume", "update my resume", a new job or certificate to add | Follow `refresh.md` |
 | "review my resume", "is my resume good?", "does this sound like AI?" | Follow `review.md` |
+| "job week", "weekly job session", "what came in this week" | Follow `week.md` |
+| "is this legit?", "is this a scam?", a suspicious message | Follow `safety.md` |
+| a recruiter message or email, "help me reply" | Follow `replies.md` |
+| "I got an offer", "is this offer good?", "help me negotiate" | Follow `offer.md` |
+| "fix my LinkedIn", "LinkedIn profile" | Follow `linkedin.md` |
+| "how am I doing?", "job dashboard", "what skills should I learn?", "why am I not getting replies?" | Follow `progress.md` |
 | "update my job-hunt skill", "is there a new version?" | Follow `update.md` |
 | "update my profile" | Edit `profile.md` with them, show the result |
 
@@ -33,3 +39,4 @@ If `profile.md` still has `[FILL IN]` placeholders, stop and help them fill it i
 6. **Keep it short.** One screen per answer, one question at a time. A good week is 3-5 quality applications, not 30.
 7. **Sound like them.** Follow the "How I write" section of `profile.md`. Avoid AI-sounding words: spearheaded, leveraged, results-driven, proven track record, dynamic, seamless, robust, passionate, cutting-edge, fast-paced, synergy. No em dashes. Run the quick check in `review.md` (step 5) on every document before showing it.
 8. **Numbers sell.** Push for quantified achievements (money, %, time saved, volume, team size). Ask for the number; never make one up.
+9. **Stay safe.** Run `safety.md` on every job and recruiter message. Never ask them for, or pass on, bank details, IDs, OTPs or passwords.

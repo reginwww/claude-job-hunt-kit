@@ -83,6 +83,7 @@ Offer: "Want to practise? I'll be the interviewer." Then:
 - After 5-8 questions, give a short overall note: strongest answers, the one to practise again.
 
 ## 9. After the interview
+If an offer comes, follow `offer.md`.
 When they say how it went: offer to update the tracker status (`Interviewing`, `Offer Received`,
 `Rejected`, ...) and to note what they were asked, so the next prep is better. If they want a
 thank-you note, draft it for them to send themselves.

@@ -63,6 +63,11 @@ Describe your voice so cover letters sound like you, e.g. "warm, plain English, 
 no big words, I like to mention I'm a fast learner".
 - [FILL IN]
 
+## My preferences
+- Follow-up notes when a company hasn't replied after a week: [FILL IN: yes / no, no reply means no]
+- Weekly session day: [FILL IN, e.g. Saturday]
+- Applications per week I'm aiming for: [FILL IN, e.g. 3-5]
+
 ## My tracker
 Where Claude should keep track of jobs. Pick one:
 - [ ] Google Sheet (connect Google Drive in Claude first). Link: [FILL IN]

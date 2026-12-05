@@ -1,5 +1,12 @@
 # What's new
 
+## 1.4.0 (2026-12-05)
+- New: **"job week"** weekly session (replies, tracker updates, this week's picks, one-screen plan).
+- New: **scam and red-flag check** on every job and recruiter message, plus "is this legit?".
+- New: **recruiter replies**, **offer check and salary negotiation**, **LinkedIn makeover**.
+- New: **"how am I doing?"** dashboard, skill-gap tally with course suggestions, and "why am I not getting replies?".
+- profile.md has a new "My preferences" section (follow-ups, weekly day, applications per week).
+
 ## 1.3.0 (2026-12-05)
 - New: **"update my job-hunt skill"** gets the latest version and keeps your profile.md.
 

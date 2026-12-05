@@ -15,6 +15,7 @@ Compare the job with `profile.md`:
 Give 3-4 direct bullet reasons. Also note: pay vs their ask (convert currencies roughly), hours,
 hybrid details (office days, where), and red flags (vague company, no salary, copy-paste agency post).
 List **gaps**: things the job wants that they don't have.
+Run `safety.md`: one line if it looks legit; a clear warning (and stop) if it looks like a scam.
 If SKIP, stop here, say why in two lines, and suggest what to look for instead.
 
 ## 3. Tailored resume (STRONG FIT or POSSIBLE)
@@ -55,6 +56,7 @@ Show this row, then add it after they say yes (or let them paste it):
 |---|---|---|---|---|---|---|---|---|---|---|
 | (blank) | Example Co | Finance Manager | Himalayas | PHP 100k | https://... | Yes | To Apply | (blank) | STRONG FIT: close + Xero. Gap: NetSuite | (blank) |
 
+Write each gap as "Gap: <tool or skill>" in the notes (the skill-gap tally in `progress.md` counts these).
 Check first that the same company + role isn't already there.
 
 ## 7. Summary (one screen)
