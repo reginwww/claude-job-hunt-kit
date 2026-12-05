@@ -1,5 +1,15 @@
 # What's new
 
+## 1.5.0 (2026-12-05)
+- **Fresh and open jobs only:** every job is opened and checked before it's listed. Closed, removed,
+  expired or 404 posts are dropped, and so is anything posted more than 14 days ago (or 7: your choice
+  in profile.md). Each job shows its posted date and "checked open today".
+- Job search now uses dated job-board feeds and your **job-alert emails** first, then web search.
+- New: **"set up job alerts"**: connect Gmail and turn on LinkedIn / Indeed / Jobstreet / SEEK alerts.
+- "job week" now catches **offer emails** and puts them at the top; checks old To Apply jobs are still open.
+- Before tailoring a resume, Claude checks the job is still open.
+- profile.md: new "Only show jobs posted within" setting.
+
 ## 1.4.0 (2026-12-05)
 - New: **"job week"** weekly session (replies, tracker updates, this week's picks, one-screen plan).
 - New: **scam and red-flag check** on every job and recruiter message, plus "is this legit?".

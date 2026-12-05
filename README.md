@@ -10,6 +10,9 @@ want once, then you can just say:
   from your real experience, gaps, questions to ask, company brief, checklist) plus a mock interview
 - **"review my resume"** → scores it like a recruiter, turns duties into quantified achievements
   (it asks you for the numbers, it never makes them up) and removes anything that sounds AI-written
+- Every job it shows is **checked to be still open and posted in the last 14 days** (or 7, your choice)
+- **"set up job alerts"** → connects your email and sets up LinkedIn / Indeed / Jobstreet alerts so
+  searches catch the newest jobs
 - **"job week"** → a weekly session: replies, tracker updates, this week's picks and a one-screen plan
 - **"is this legit?"** → checks a job or message for scam signs (every job gets this check anyway)
 - **paste a recruiter message** → drafts a reply in your voice for you to send
@@ -36,6 +39,7 @@ job-hunt/
 ├── apply.md     ← how to check fit + write resume and cover letter
 ├── applied.md   ← how to update your tracker
 ├── review.md    ← resume review: numbers, achievements, sounds human
+├── alerts.md    ← connect email + set up job alerts
 ├── week.md      ← the weekly session
 ├── safety.md    ← scam and red-flag check
 ├── replies.md   ← replies to recruiters and employers
@@ -101,6 +105,11 @@ Zip **only the `job-hunt` folder** (not the whole kit):
 2. In claude.ai **Settings → Connectors**, connect **Google Drive**
 3. Paste the sheet's link into the "My tracker" section of `profile.md` (then re-zip and re-upload)
 
+### Step 5b: Connect your email (recommended)
+In claude.ai **Settings → Connectors**, connect **Gmail**. Claude only reads it (job alerts, replies,
+offers); it never sends or deletes. Then say **"set up job alerts"** and Claude walks you through turning
+on alerts in LinkedIn, Indeed, Jobstreet and others.
+
 No Google? Pick "just show me the row" in `profile.md` and copy rows into any spreadsheet yourself.
 
 ### Step 6: Try it
@@ -119,6 +128,7 @@ Start a new chat and type: **`job search`**
 | `I got an interview with Example Co on Thursday` | Researches the company, asks for your real stories, builds a one-page prep sheet with tick-box checklist |
 | `mock interview` | Claude plays the interviewer, one question at a time, with feedback after each answer |
 | `review my resume` | Recruiter-style scorecard, top 3 fixes, before/after bullets with your numbers, AI-sounding words removed |
+| `set up job alerts` | Connects email and turns on job-site alerts, step by step |
 | `job week` | Weekly session: replies, tracker updates, pick 3-5 jobs, one-screen plan |
 | `is this legit?` + a job or message | Scam and red-flag check with safe next steps |
 | a recruiter message | Reply draft in your voice (you send it) |

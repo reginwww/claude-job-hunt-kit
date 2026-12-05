@@ -8,11 +8,15 @@ A good week is 3-5 quality applications.
 1. **Replies.** If an email connector (e.g. Gmail) is connected, search the last 8 days for real
    employer or recruiter messages: interview invites, recruiter approaches, rejections, offers. Search
    words like application, interview, candidacy, recruiter, opportunity, unfortunately, "next steps",
+   offer, "offer letter", contract, "employment agreement", "welcome aboard", onboarding,
    and senders like greenhouse.io, lever.co, ashbyhq.com, workable.com, myworkday.com. Skip job alerts
    and marketing. No connector? Ask them to paste any replies they got.
+   **Offers go to the top of the digest**, with "want me to check this offer?" (`offer.md`).
 2. **Tracker changes.** Match replies to tracker rows (rejection → `Rejected`, invite → `Interview Scheduled`).
 3. **Check-backs due.** Rows with Status `Applied` whose Follow-up date is today or earlier.
-4. **New jobs.** Run `search.md` (or read job-alert emails if connected), skipping anything already in the tracker.
+4. **New jobs.** Run `search.md`. It reads job-alert emails (if connected), the job-board feeds and web search,
+   and lists only jobs it has **checked are still open and posted within the window**.
+   Also re-check any `To Apply` rows older than 14 days: if a post has closed, offer to mark it `Withdrawn` or `Skip`.
 
 Save the digest (Claude Code: `job-hunt/digests/YYYY-MM-DD.md` in their documents folder, ask where
 the first time; claude.ai: keep it in the chat).

@@ -4,6 +4,10 @@
 Open the link. Pull out: company, role title, location / remote policy, main duties, required vs
 preferred qualifications, salary, how to apply, any screening questions.
 If the page won't open (LinkedIn, Indeed and SEEK often block), ask them to paste the job description.
+**Check it's still open before doing any work:** if the page says it's closed, expired, removed or no
+longer accepting applications, or the closing date has passed, stop and tell them. If it was posted
+more than 14 days ago, say so: they can still apply, but older posts get fewer replies. If you can't
+see the page, ask them to confirm it's still open.
 
 ## 2. Fit check (always, before writing anything)
 Compare the job with `profile.md`:

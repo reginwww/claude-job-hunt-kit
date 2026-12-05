@@ -65,6 +65,7 @@ no big words, I like to mention I'm a fast learner".
 
 ## My preferences
 - Follow-up notes when a company hasn't replied after a week: [FILL IN: yes / no, no reply means no]
+- Only show jobs posted within the last: [FILL IN: 7 or 14 days (14 is the maximum)]
 - Weekly session day: [FILL IN, e.g. Saturday]
 - Applications per week I'm aiming for: [FILL IN, e.g. 3-5]
 
