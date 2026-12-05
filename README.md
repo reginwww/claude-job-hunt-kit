@@ -1,0 +1,102 @@
+# Claude Job Hunt Kit
+
+A Claude **skill** that works like a personal job-hunt assistant. You give it your resume and what you
+want once, then you can just say:
+
+- **"job search"** → it finds fresh posts that fit you and shows a short list
+- **paste a job link** → it checks your fit honestly, then writes a tailored resume and cover letter
+- **"I applied to Example Co"** → it updates your job tracker
+
+It **never invents** experience, and it **never applies or sends anything** for you. You stay in control.
+
+---
+
+## What's a skill?
+
+A skill is a folder of instructions Claude reads when it needs them. Think of it as a training
+manual you hand to an assistant: "here's who I am, here's how I want you to search, here's how to write
+my resume". You set it up once and it follows the same steps every time.
+
+```
+job-hunt/
+├── SKILL.md     ← the "front page": what the skill does and its rules
+├── profile.md   ← YOU fill this in: your resume, roles, pay, deal-breakers
+├── search.md    ← how to search for jobs
+├── apply.md     ← how to check fit + write resume and cover letter
+└── applied.md   ← how to update your tracker
+```
+
+The only file you need to change is **`profile.md`**.
+
+---
+
+## Setup (about 20 minutes)
+
+### What you need
+- A Claude account at [claude.ai](https://claude.ai) (a paid plan works best; skills and file creation
+  need **Code execution** turned on)
+- Your current resume (Word, PDF or plain text)
+- Optional: a Google account, for the job tracker
+
+### Step 1: Download this kit
+On this GitHub page click the green **Code** button → **Download ZIP**, then unzip it.
+
+### Step 2: Fill in your profile
+Open `job-hunt/profile.md` in any text editor (TextEdit on Mac, Notepad on Windows) and replace every
+`[FILL IN]`. Paste your full resume where it says so. Save.
+
+> Don't want to type it? Skip this step. After Step 4, say **"job search"** and Claude will interview
+> you and give you a finished profile. Paste that into `profile.md`, then redo Step 3 and 4.
+
+### Step 3: Zip the skill folder
+Zip **only the `job-hunt` folder** (not the whole kit):
+- Mac: right-click `job-hunt` → **Compress "job-hunt"**
+- Windows: right-click `job-hunt` → **Send to → Compressed (zipped) folder**
+
+### Step 4: Upload it to Claude
+1. In claude.ai, open **Settings → Capabilities**
+2. Make sure **Code execution and file creation** is on
+3. Under **Skills**, click **Upload skill** and choose `job-hunt.zip`
+4. Make sure the skill's switch is **on**
+
+### Step 5: Set up your tracker (optional but recommended)
+1. In Google Sheets, create a new sheet and use **File → Import** to upload `tracker-template.csv`
+   from this kit
+2. In claude.ai **Settings → Connectors**, connect **Google Drive**
+3. Paste the sheet's link into the "My tracker" section of `profile.md` (then re-zip and re-upload)
+
+No Google? Pick "just show me the row" in `profile.md` and copy rows into any spreadsheet yourself.
+
+### Step 6: Try it
+Start a new chat and type: **`job search`**
+
+---
+
+## Everyday use
+
+| You type | What happens |
+|---|---|
+| `job search` | Short list of up to 10 fresh jobs, each marked STRONG FIT or POSSIBLE, with links |
+| a job link (or paste the job description) | Honest fit check. If it's worth it: tailored resume + cover letter files |
+| a job link + its screening questions | Also drafts answers in your voice |
+| `I applied to Example Co` | Marks it Applied in your tracker with a check-back date |
+| `update my profile` | Helps you change pay, roles, deal-breakers, new skills |
+
+**Always read the resume before you send it.** Claude is good, not perfect.
+
+---
+
+## Changing it later
+Edit `profile.md` (new skill, new pay range, new deal-breaker), zip the `job-hunt` folder again and
+upload it to replace the old one. Want different search sites for your country? Edit `search.md`.
+
+## Using Claude Code instead (for the techy)
+Copy the `job-hunt` folder to `~/.claude/skills/job-hunt/`. Claude Code can then edit `profile.md`
+for you directly, and save resumes straight to a folder on your computer.
+
+---
+
+## Privacy
+- Your `profile.md` has your personal details. **Don't post your filled-in copy publicly**
+  (don't commit it back to a public GitHub repo).
+- The skill only reads public job pages and never signs in to job sites for you.
