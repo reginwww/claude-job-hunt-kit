@@ -1,5 +1,8 @@
 # What's new
 
+## 1.5.1 (2026-12-05)
+- Added a licence (CC BY-NC 4.0): free to use and share with credit, not for sale.
+
 ## 1.5.0 (2026-12-05)
 - **Fresh and open jobs only:** every job is opened and checked before it's listed. Closed, removed,
   expired or 404 posts are dropped, and so is anything posted more than 14 days ago (or 7: your choice

@@ -170,3 +170,9 @@ for you directly, and save resumes straight to a folder on your computer.
 - Your `profile.md` has your personal details. **Don't post your filled-in copy publicly**
   (don't commit it back to a public GitHub repo).
 - The skill only reads public job pages and never signs in to job sites for you.
+
+## Licence
+**Free to use and share, not for sale.** This kit is licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you can use it, share it and change
+it for yourself, as long as you credit the original (this page). You may not sell it, charge for it,
+or use it in a paid product or service. See [LICENSE](LICENSE).
