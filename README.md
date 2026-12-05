@@ -35,7 +35,22 @@ The only file you need to change is **`profile.md`**.
 
 ---
 
-## Setup (about 20 minutes)
+## Quick install
+
+**Using Claude Code** (the desktop app's Code tab, VS Code, or terminal)? Just paste this to Claude:
+
+> Install the job-hunt skill from https://github.com/reginwww/claude-job-hunt-kit into my `~/.claude/skills/job-hunt` folder, then interview me to fill in `profile.md`.
+
+**Using claude.ai** (website or app)? Claude can't install skills into your account by itself, so you
+upload it once:
+1. Download the ready-made zip: **[job-hunt.zip](https://github.com/reginwww/claude-job-hunt-kit/releases/latest/download/job-hunt.zip)**
+2. Go to **Settings → Capabilities**, turn on **Code execution and file creation**, then under
+   **Skills** click **Upload skill** and choose `job-hunt.zip`
+3. New chat → type **`job search`**. Claude interviews you and gives you your finished `profile.md`.
+4. To make Claude remember it: unzip, replace `profile.md` with yours, zip the `job-hunt` folder again
+   and re-upload (Steps 3-4 below).
+
+## Full setup, step by step (about 20 minutes)
 
 ### What you need
 - A Claude account at [claude.ai](https://claude.ai) (a paid plan works best; skills and file creation
