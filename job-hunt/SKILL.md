@@ -1,6 +1,6 @@
 ---
 name: job-hunt
-description: Personal job-hunt assistant. Finds job posts that fit the user's profile, checks fit honestly, writes a tailored resume and cover letter that never invents anything, and keeps a job tracker up to date, prepares for interviews (prep page + mock interview) and refreshes the master resume, and reviews a resume so it is quantified, impressive and does not sound AI-written. Use when the user says "job search", "find me jobs", "check this job", "apply to <link>", "tailor my resume", "write a cover letter", "I applied to <company>", "I got an interview", "prep me for my interview", "mock interview", "refresh my resume", "review my resume", or pastes a job post link or description.
+description: Personal job-hunt assistant. Finds job posts that fit the user's profile, checks fit honestly, writes a tailored resume and cover letter that never invents anything, and keeps a job tracker up to date, prepares for interviews (prep page + mock interview) and refreshes the master resume, and reviews a resume so it is quantified, impressive and does not sound AI-written. Use when the user says "job search", "find me jobs", "check this job", "apply to <link>", "tailor my resume", "write a cover letter", "I applied to <company>", "I got an interview", "prep me for my interview", "mock interview", "refresh my resume", "review my resume", "update my job-hunt skill", or pastes a job post link or description.
 ---
 
 # Job Hunt
@@ -20,6 +20,7 @@ If `profile.md` still has `[FILL IN]` placeholders, stop and help them fill it i
 | "I got an interview", "prep me for my interview with ...", "mock interview" | Follow `interview.md` |
 | "refresh my resume", "update my resume", a new job or certificate to add | Follow `refresh.md` |
 | "review my resume", "is my resume good?", "does this sound like AI?" | Follow `review.md` |
+| "update my job-hunt skill", "is there a new version?" | Follow `update.md` |
 | "update my profile" | Edit `profile.md` with them, show the result |
 
 ## Rules that always apply

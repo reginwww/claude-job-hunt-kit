@@ -30,6 +30,7 @@ job-hunt/
 ├── apply.md     ← how to check fit + write resume and cover letter
 ├── applied.md   ← how to update your tracker
 ├── review.md    ← resume review: numbers, achievements, sounds human
+├── update.md    ← how to get the latest version (keeps your profile)
 ├── interview.md ← interview prep page + mock interview
 └── refresh.md   ← how to update your master resume
 ```
@@ -112,6 +113,20 @@ Start a new chat and type: **`job search`**
 **Always read the resume before you send it.** Claude is good, not perfect.
 
 ---
+
+## Getting updates
+Updates are **not automatic**. When there's a new version:
+
+- **Claude Code:** type **`update my job-hunt skill`**. Claude backs up your profile, gets the latest
+  files, keeps your `profile.md`, and tells you what's new. Then start a new session.
+  (Installed before version 1.3.0? Your copy doesn't know this command yet. Paste this once instead:
+  *"Update my job-hunt skill from https://github.com/reginwww/claude-job-hunt-kit. Replace every file in
+  ~/.claude/skills/job-hunt except profile.md, then show me what's new."*)
+- **claude.ai:** save your `profile.md`, download the new
+  [job-hunt.zip](https://github.com/reginwww/claude-job-hunt-kit/releases/latest/download/job-hunt.zip),
+  put your `profile.md` into it, re-zip and re-upload.
+
+See what changed in [job-hunt/CHANGELOG.md](job-hunt/CHANGELOG.md).
 
 ## Changing it later
 Edit `profile.md` (new skill, new pay range, new deal-breaker), zip the `job-hunt` folder again and
